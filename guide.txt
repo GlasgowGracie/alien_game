@@ -1,0 +1,2 @@
+virtual environment used as an earlier version of python needed to install pygame
+virtual environment name - aliens
